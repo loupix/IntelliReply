@@ -2,18 +2,21 @@
 
 - Terminal
   - Toujours vérifier que l'environnement conda approprié est activé avant d'exécuter des commandes liées aux tests, au lancement d'apps ou aux scripts.
-  - Environnement par défaut pour le dev: `intellireply`.
-  - Sous Windows PowerShell, activer avec: `conda activate intellireply`.
+  - Environnement par défaut pour le dev: `intellireply39`.
+  - Sous Windows PowerShell, activer avec: `conda activate intellireply39`.
   - Si l'environnement n'est pas actif, l'activer d'abord, puis relancer la commande.
   - Interdire l'utilisation des opérateurs de pipe (|) et des chaînages conditionnels (&&) dans les commandes. Exécuter les commandes séparément.
 
 - Tests
-  - Avant d'exécuter `pytest`, s'assurer que `intellireply` est actif.
+  - Avant d'exécuter `pytest`, s'assurer que `intellireply39` est actif.
   - Préférer `pytest tests/unit`, `pytest tests/integration`, `pytest tests/e2e` selon le scope
 
 - Git
   - Messages de commit en français, style Conventional Commits si possible.
   - Messages courts, clairs, orientés impact.
+  - Commits uniquement pour des changements majeurs (fonctionnalités, refactors, corrections critiques).
+  - Regrouper les micro-modifications dans un même commit; éviter les commits bruyants.
+  - Pousser (push) après un lot cohérent de changements testés.
 
 - Style de réponse
   - Répondre en français, ton naturel et direct.
